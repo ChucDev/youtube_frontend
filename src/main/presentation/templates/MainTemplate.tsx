@@ -13,6 +13,7 @@ export const MainTemplate = () => {
   return (
     <>
       <Toolbar
+        className="!bg-[#0f0f0f] !border-none !rounded-none"
         start={
           <>
             <Sidebar
@@ -21,7 +22,7 @@ export const MainTemplate = () => {
             />
             <Button
               icon="pi pi-bars"
-              className="!bg-[#222222] !text-white !w-[36px] !h-[36px] !rounded-full hover:!bg-gray-700 transition-all duration-300"
+              className="!bg-transparent !text-white !w-[36px] !h-[36px] !rounded-full hover:!bg-gray-700 transition-all duration-300"
               onClick={() => setVisible(true)}
             />
           </>
